@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Traffic Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container fadeIn">
+
+  <h1 class="title">Smart Traffic Navigator</h1>
+  <p class="subtitle">Check real-time traffic instantly</p>
+
+  <div class="search-card">
+    <input type="text" id="roadInput" placeholder="Enter road name…">
+    <button class="glow-btn" onclick="checkTraffic()">Check Traffic</button>
+  </div>
+
+  <h2 class="section-title">Popular Roads</h2>
+
+  <div class="road-list">
+    <div class="road-item" onclick="autoFill(' Chennamma circle')">Chennamma circle</div>
+    <div class="road-item" onclick="autoFill('DC office road')">DC office road</div>
+    <div class="road-item" onclick="autoFill('congress road')">congress road</div>
+    <div class="road-item" onclick="autoFill('kacheri road')">kacheri road</div>
+    <div class="road-item" onclick="autoFill('Park Road')">Park Road</div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

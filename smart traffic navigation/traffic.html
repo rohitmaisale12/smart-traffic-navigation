@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<script
+src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCsCVA9tz4Ml0JwwYkZ9l64E-YmT82VGxQ"></script>"
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traffic Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container fadeIn">
+
+  <h1 class="title" id="roadTitle"></h1>
+
+  <div class="status-card">
+    <div class="signal" id="signalLight"></div>
+    <h2 id="trafficStatus"></h2>
+    <h1 id="trafficPercent"></h1>
+    <p id="updatedTime"></p>
+  </div>
+
+  <div class="info-card">
+    <h2>Traffic Speed</h2>
+    <p>Current Speed: <span id="speed"></span></p>
+    <p>Normal Speed: 50 km/h</p>
+    <p>Affected Distance: 0.5 km</p>
+  </div>
+
+</div>
+
+
+<script src="traffic.js"></script>
+</body>
+</html>
